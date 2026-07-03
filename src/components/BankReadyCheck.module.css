@@ -1,0 +1,62 @@
+.headerRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.qCount {
+  white-space: nowrap;
+}
+
+.sentence {
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 2;
+}
+
+.blank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 104px;
+  min-height: 34px;
+  padding: 2px 14px;
+  border-radius: 99px;
+  border: 2.5px dashed var(--line);
+  background: var(--bg);
+  font-weight: 900;
+  vertical-align: middle;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.blankCorrect {
+  border: 2.5px solid var(--green);
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.blankWrong {
+  border: 2.5px solid var(--bad);
+  background: var(--bad-soft);
+  color: var(--bad);
+}
+
+.wordRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.wordBtn {
+  min-height: 48px;
+  padding: 10px 8px;
+  font-size: 15px;
+}
+
+.bigEmoji {
+  font-size: 58px;
+  line-height: 1;
+}

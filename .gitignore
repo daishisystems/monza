@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# environment (none required today; keep secrets out regardless)
+.env
+.env.*
+!.env.example
+
+# testing
+coverage/
+
+# deployment
+.vercel
+
+# misc
+.DS_Store
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# local-only tool settings
+.claude/settings.local.json

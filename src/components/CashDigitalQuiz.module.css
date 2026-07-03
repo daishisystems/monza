@@ -1,0 +1,91 @@
+/* CashDigitalQuiz — screen-specific styles */
+
+.topRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+}
+
+.counter {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.scorePill {
+  white-space: nowrap;
+}
+
+/* tall two-up choice buttons */
+.choice {
+  flex-direction: column;
+  gap: 6px;
+  min-height: 104px;
+  padding: 16px 12px;
+}
+
+.choiceEmoji {
+  font-size: 32px;
+  line-height: 1;
+}
+
+/* feedback states — !important so they win over .btn-choice.selected */
+.choiceCorrect {
+  border-color: var(--green) !important;
+  background: var(--green-soft) !important;
+  color: var(--green) !important;
+}
+
+.choiceWrong {
+  border-color: var(--bad) !important;
+  background: var(--bad-soft) !important;
+  color: var(--bad) !important;
+}
+
+.choiceDim {
+  opacity: 0.5;
+}
+
+.choiceLocked {
+  cursor: default;
+}
+
+.choiceLocked:active {
+  transform: none;
+}
+
+/* results ✓/✗ dots */
+.dots {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 900;
+  color: #fff;
+}
+
+.dotRight {
+  background: var(--green);
+}
+
+.dotWrong {
+  background: var(--bad);
+}
+
+.scoreValue {
+  color: var(--coral);
+}
+
+.resultEmoji {
+  font-size: 44px;
+  line-height: 1;
+}

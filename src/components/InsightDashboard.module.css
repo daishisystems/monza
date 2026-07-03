@@ -1,0 +1,105 @@
+/* InsightDashboard — Screen 7 (Monzo demo/admin view) */
+
+/* hero (.card-dark) text tweaks for legibility on navy */
+.heroEyebrow {
+  color: #ffab9d;
+}
+
+.heroSubtitle {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* mini progress bar under each stat */
+.miniTrack {
+  height: 6px;
+  border-radius: 99px;
+  background: #f0e2dc;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.miniFill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--coral), #ff7a54);
+  animation: growBar 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes growBar {
+  from {
+    width: 0;
+  }
+}
+
+/* callout cards */
+.goldCard {
+  background: var(--gold-soft);
+}
+
+.coralCard {
+  background: var(--coral-tint);
+}
+
+.calloutLabel {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.goldLabel {
+  color: #a56a00;
+}
+
+.coralLabel {
+  color: var(--coral-deep);
+}
+
+.nextRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nextMain {
+  flex: 1;
+  min-width: 0;
+}
+
+.arrowBubble {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--coral-soft);
+  color: var(--coral-deep);
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  font-weight: 900;
+}
+
+/* NestiFi wordmark — text styling only */
+.wordmark {
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.wordmarkDot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--coral);
+  margin-left: 3px;
+}
+
+/* wrapping module pills */
+.pillWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

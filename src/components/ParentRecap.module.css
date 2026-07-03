@@ -1,0 +1,156 @@
+/* ParentRecap — calmer, grown-up register: navy/ink accents. */
+
+.titleBlock {
+  display: grid;
+  gap: 5px;
+  padding: 2px 2px 0;
+}
+
+.sectionLabel {
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+/* --- What Jamie learned --- */
+
+.learnedList {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+}
+
+.learnedRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.checkCircle {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--green-soft);
+  color: var(--green);
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.learnedText {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+/* --- Mission results --- */
+
+.resultList {
+  display: grid;
+}
+
+.resultRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+}
+
+.resultRow + .resultRow {
+  border-top: 1px solid var(--line);
+}
+
+.resultEmoji {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  background: #e7ecf7;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+}
+
+.resultLabel {
+  flex: 1;
+  min-width: 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+.resultValue {
+  flex: none;
+  max-width: 55%;
+  font-size: 15.5px;
+  font-weight: 900;
+  color: var(--ink-deep);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  line-height: 1.3;
+}
+
+/* --- Worth a chat --- */
+
+.chatCard {
+  background: var(--gold-soft);
+  box-shadow: none;
+}
+
+.chatTitle {
+  font-size: 15.5px;
+  font-weight: 900;
+  color: var(--ink-deep);
+  margin-bottom: 4px;
+}
+
+.chatBody {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+/* --- Conversation starters --- */
+
+.starterList {
+  display: grid;
+  gap: 10px;
+}
+
+.starterRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.starterIcon {
+  flex: none;
+  font-size: 17px;
+  margin-top: 7px;
+}
+
+.starterBubble {
+  background: #eef1f8;
+  border-radius: 4px 16px 16px 16px;
+  padding: 10px 14px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+/* --- CTA --- */
+
+.ctaBlock {
+  display: grid;
+  gap: 10px;
+}

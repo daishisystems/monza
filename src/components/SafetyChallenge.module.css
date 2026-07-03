@@ -1,0 +1,163 @@
+/* Screen 2 — The £500 Challenge */
+
+/* ---- "Idea X of 4" indicator ---- */
+
+.ideaMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: #f0e2dc;
+  transition:
+    width 0.25s ease,
+    background-color 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.dotDone {
+  background: var(--coral);
+  opacity: 0.35;
+}
+
+.dotActive {
+  width: 22px;
+  background: var(--coral);
+  opacity: 1;
+}
+
+/* ---- rating card ---- */
+
+.optionHead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.optionEmoji {
+  flex: none;
+  width: 74px;
+  height: 74px;
+  border-radius: 22px;
+  background: var(--coral-tint);
+  display: grid;
+  place-items: center;
+  font-size: 44px;
+  line-height: 1;
+}
+
+/* ---- summary rows ---- */
+
+.summaryList {
+  display: grid;
+  gap: 8px;
+}
+
+.summaryRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  animation: popIn 0.32s ease both;
+}
+
+.summaryRowBank {
+  background: var(--coral-tint);
+  border: 2px solid var(--coral-soft);
+}
+
+.summaryEmoji {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--coral-tint);
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+
+.summaryRowBank .summaryEmoji {
+  background: #fff;
+}
+
+.summaryMain {
+  flex: 1;
+  min-width: 0;
+}
+
+.summaryText {
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.summaryScores {
+  margin-top: 3px;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bankChipWrap {
+  margin-top: 7px;
+}
+
+/* ---- big idea quote card ---- */
+
+.quoteCard {
+  position: relative;
+  overflow: hidden;
+  padding-left: 26px;
+}
+
+.quoteMark {
+  position: absolute;
+  top: -12px;
+  left: 10px;
+  font-size: 96px;
+  font-weight: 900;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.12);
+  pointer-events: none;
+  user-select: none;
+}
+
+.quoteLabel {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.quoteText {
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}

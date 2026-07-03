@@ -1,0 +1,148 @@
+/* TransactionTracker — Screen 4 centrepiece styles */
+
+/* ---------- opening letter ---------- */
+
+.letter {
+  display: grid;
+  gap: 12px;
+}
+
+.letterMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ---------- persistent balance card ---------- */
+
+.balanceMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.metaPill {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 99px;
+  padding: 4px 11px;
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+}
+
+.pulse {
+  animation: balancePulse 0.7s ease;
+  transform-origin: left center;
+}
+
+@keyframes balancePulse {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.07);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ---------- transaction card ---------- */
+
+.txHeader {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.txEmoji {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: var(--coral-tint);
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+}
+
+.txAmount {
+  font-size: 34px;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-align: center;
+  margin-top: 14px;
+}
+
+/* answered-state colouring on the locked choice buttons
+   (specificity tripled so it wins over `.btn:disabled`) */
+
+.choiceCorrect.choiceCorrect.choiceCorrect {
+  border-color: var(--green);
+  background: var(--green-soft);
+  color: var(--green);
+  opacity: 1;
+}
+
+.choiceWrong.choiceWrong.choiceWrong {
+  border-color: var(--bad);
+  background: var(--bad-soft);
+  color: var(--bad);
+  opacity: 1;
+}
+
+/* ---------- statement hero ---------- */
+
+.hero {
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  text-align: center;
+  padding: 28px 20px;
+}
+
+.heroEyebrow {
+  color: #ff9d8a;
+}
+
+.heroBalance {
+  font-size: 54px;
+}
+
+.heroLine {
+  font-size: 15px;
+  font-weight: 800;
+  opacity: 0.9;
+}
+
+/* ---------- full statement ---------- */
+
+.statementCard {
+  display: grid;
+  gap: 2px;
+}
+
+.stmtOpening {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 2px 10px;
+}
+
+/* flatten shared .list-row inside the statement (specificity doubled) */
+.stmtRow.stmtRow {
+  box-shadow: none;
+  background: transparent;
+  border-radius: 0;
+  padding: 9px 2px;
+}
+
+.finalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 900;
+  font-size: 17px;
+  padding: 12px 2px 2px;
+}
