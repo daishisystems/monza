@@ -58,8 +58,10 @@ Five child-facing steps, then the two value screens:
 | 6   | **Parent Recap**            | Parent guide                     | What Jamie learned, the actual scores from this run, a gentle "worth a chat" nudge if a misconception surfaced, and four home conversation starters                                                                                                                      |
 | 7   | **Monzo Insight Dashboard** | Commercial concept               | Illustrative anonymised metrics, most common misconception, recommended next mission, and the pipeline of next modules                                                                                                                                                   |
 
-Everything the app says lives in one reviewable file:
-[`src/data/mission.ts`](src/data/mission.ts).
+All learning content — prompts, coach lines, hints, transactions, quiz
+answer keys, parent copy — lives in one reviewable file:
+[`src/data/mission.ts`](src/data/mission.ts). (Small UI chrome strings like
+button labels live in their components.)
 
 ## Quick start
 
@@ -116,11 +118,12 @@ Key decisions:
 parent → insights`) and a `MissionResults` accumulator. Each screen is a
   self-contained client component that reports upward through an
   `onComplete` callback. Restarting resets state in one place.
-- **Content as data.** Every string — prompts, coach lines, hints,
+- **Content as data.** The learning content — prompts, coach lines, hints,
   transactions, quiz options, parent copy, dashboard metrics — is exported
-  per-screen from [`src/data/mission.ts`](src/data/mission.ts). Components
-  render content; they don't own it. This is the seam where a CMS,
-  localisation, or additional missions would plug in.
+  per-screen from [`src/data/mission.ts`](src/data/mission.ts); components
+  render it rather than owning it (only incidental UI chrome, such as button
+  labels, is defined inline). This is the seam where a CMS, localisation, or
+  additional missions would plug in.
 - **Money is integer pence.** All amounts are integers
   (`£80.00` → `8000`), formatted through
   [`src/lib/format.ts`](src/lib/format.ts). No floating-point money, ever.
@@ -138,7 +141,7 @@ parent → insights`) and a `MissionResults` accumulator. Each screen is a
 ## Project structure
 
 ```
-├── .github/workflows/ci.yml    # lint, typecheck, test, build on every push
+├── .github/workflows/ci.yml    # lint, typecheck, test, build (main + PRs)
 ├── DESIGN.md                   # design-system + component conventions
 ├── docs/DEMO_SCRIPT.md         # presenter walkthrough
 ├── src/
@@ -218,12 +221,12 @@ tree for forbidden phrasings and fails the build if one appears.
 - **Types**: TypeScript `strict` with `tsc --noEmit` in CI.
 - **CI**: GitHub Actions ([.github/workflows/ci.yml](.github/workflows/ci.yml))
   runs format check → lint → typecheck → tests → production build on every
-  push and PR.
+  push to `main` and on every pull request.
 
 ## Deployment
 
-The app is a fully static Next.js build with no server dependencies, so any
-Node-capable or static host works:
+The app has no backend of its own — no database, no APIs, no environment
+variables — so any Node-capable host can serve the Next.js build:
 
 - **Vercel** (fastest): `npx vercel` from the repo root — no configuration
   needed. Use `npx vercel --prod` for a stable URL to share before the

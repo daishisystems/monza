@@ -19,9 +19,14 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "next": "15.3.3",
+    "next": "^15.5.20",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.10"
+    }
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.5",

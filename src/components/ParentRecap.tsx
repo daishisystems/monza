@@ -89,11 +89,10 @@ export default function ParentRecap({
 
       {misconceptions.map((misconception) => (
         <section key={misconception} className={`card ${styles.chatCard}`}>
-          <h2 className={styles.chatTitle}>Worth a chat: {misconception}</h2>
-          <p className={styles.chatBody}>
-            This came up during the mission — a lovely opening for a
-            conversation, not a mark against Jamie. The starters below can help.
-          </p>
+          <h2 className={styles.chatTitle}>
+            {parentRecap.misconceptionIntro} {misconception}
+          </h2>
+          <p className={styles.chatBody}>{parentRecap.misconceptionBody}</p>
         </section>
       ))}
 

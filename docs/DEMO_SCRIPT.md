@@ -27,8 +27,8 @@ Point out: Monzo-inspired look, "Step 1 of 5", takes about 5 minutes.
 > about their real family finances. That money-sensitivity guardrail from
 > your own lesson plan is enforced throughout."
 
-Rate one or two ideas quickly (tap stars, note Coach Penny reacting to each
-idea). At the verdict screen:
+Rate all four ideas quickly — two star taps and Next each, under 30 seconds
+total (note Coach Penny reacting to each idea). At the verdict screen:
 
 > "They discover for themselves that a bank wins on both safety and
 > organisation — that's the lesson's big idea, straight from your slides."
@@ -37,8 +37,10 @@ idea). At the verdict screen:
 
 > "Worksheet 1 becomes a tap-to-sort game."
 
-Answer one correctly, then get one **wrong on purpose** (say Digital for
-"You can see and hold it"):
+Answer one correctly, then get one **wrong on purpose** — when "You can't
+see or hold it" comes up (statement 5), answer **Cash**. That statement is
+misconception-tagged, so the app records "Digital money is not real money"
+and the Parent Recap's "Worth a chat" nudge will appear later in the demo:
 
 > "This is the NestiFi layer — the coach catches the misconception gently and
 > explains. Every wrong answer is a coaching moment, and the misconception is
@@ -57,7 +59,8 @@ Open the account, then work through 3–4 transactions:
 > of the lesson."
 
 Let them see the animated balance and the growing transaction feed (it looks
-like a Monzo feed on purpose). Jump to Statement Day if time is short:
+like a Monzo feed on purpose). If time is short, speed through the remaining
+transactions — each is just two taps — to reach Statement Day:
 
 > "Bank Statement Day: £123.00, every transaction recorded."
 

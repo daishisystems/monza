@@ -51,4 +51,5 @@ npm test            # vitest
 npm run build       # production build
 ```
 
-CI runs the same five checks on every push and pull request.
+CI runs the same five checks on every push to `main` and on every pull
+request.

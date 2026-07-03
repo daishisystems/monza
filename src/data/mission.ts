@@ -372,6 +372,9 @@ export const parentRecap = {
     "Where would you rather keep your money? Why?",
     "How many times do you think we use digital money in one day?",
   ],
+  misconceptionIntro: "Worth a chat:",
+  misconceptionBody:
+    "This came up during the mission — a lovely opening for a conversation, not a mark against Jamie. The starters below can help.",
   note: "Tip: keep it hypothetical and fun — the mission uses “imagine if…” scenarios rather than real family finances.",
   cta: "Continue learning at home",
 };
